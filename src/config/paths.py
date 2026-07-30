@@ -17,3 +17,12 @@ CLEANING_PATH = DATA_PREP_DIR / "cleaned.csv"
 FEATURED_PATH = DATA_PREP_DIR / "featured.csv"
 PREPROCESSED_TRAIN_PATH = DATA_PREP_DIR / "train.csv"
 PREPROCESSED_TEST_PATH = DATA_PREP_DIR / "test.csv"
+
+#Model Artifacts
+ARTIFACT_DIR = BASE_DIR / "artifacts"
+MODEL_PATH = ARTIFACT_DIR / "model.pkl"
+METRICS_PATH = ARTIFACT_DIR / "metrics.json"
+
+#Ensure the directories exist
+os.makedirs(DATA_PREP_DIR, exist_ok=True)
+os.makedirs(ARTIFACT_DIR, exist_ok=True)
