@@ -52,7 +52,8 @@ def evaluate_data(X_train,X_test,y_train,y_test):
     print('train score %: ', train_score * 100)
     print('test score %: ', test_score * 100)
 
-    ''' # feature importance
+    ''' 
+    # feature importance
     feature_names = get_feature_names(pipeline, X_train.columns.tolist())
     coef = pipeline.named_steps['classifier'].coef_[0]
     coef_df = pd.DataFrame({'Feature': feature_names, 'Coefficient': coef})

@@ -1,6 +1,7 @@
 import pandas as pd
 import joblib
-from sklearn.svm import SVC
+from sklearn.linear_model import LogisticRegression
+from sklearn.tree import DecisionTreeClassifier
 from sklearn.preprocessing import StandardScaler
 from  sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
@@ -23,7 +24,7 @@ def train_data(df):
     )
     pipeline =Pipeline([
         ('preprocessor' ,processor),
-        ('classifier' ,SVC(max_iter=1000,class_weight='balanced'))
+        ('classifier' ,DecisionTreeClassifier(max_depth=10,random_state=42))
     ])
 
     print("Training the model...")
